@@ -1,5 +1,7 @@
 # Доступные ресурсы и исходные компоненты
 
+**Приоритетный источник деталей:** [naked-singularity/components](https://github.com/naked-singularity/components), прежде всего [catalog.csv](https://github.com/naked-singularity/components/blob/main/catalog.csv). Перед подбором проверять здесь наличие подходящей позиции и достоверность её идентификации; внешние закупки рассматривать, только когда имеющиеся детали не решают задачу. **Утверждённые пользователем для TinyScope экземпляры** фиксировать отдельно в [components/tinyscope/reservations.csv](https://github.com/naked-singularity/components/blob/main/tinyscope/reservations.csv); проектное резервирование не подтверждает физический остаток. Не резервировать предварительные предложения.
+
 Это конспект обсуждения, не выверенный BOM. Номенклатура, распиновка и исправность выпаянных компонентов требуют проверки.
 
 ## Основные
