@@ -1,0 +1,20 @@
+TinyScope — Copyright (c) 2026 TinyScope contributors
+
+Unless explicitly marked otherwise, the following terms apply separately
+to original project materials by type, regardless of directory:
+
+* Firmware, web application, scripts and code examples: MIT
+  See LICENSES/MIT.txt
+* Hardware designs, including schematics, PCB layouts, BOMs and fabrication
+  files, including exports of those designs: CERN-OHL-P-2.0
+  See LICENSES/CERN-OHL-P-2.0.txt
+* Documentation, instructions, photographs and explanatory illustrations:
+  CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+  See LICENSES/CC-BY-4.0.txt
+
+These are not alternative licences for the same material. Embedded code
+and hardware designs retain their respective terms within documentation.
+Third-party materials remain subject to their own terms.
+
+Source and attribution: TinyScope contributors
+https://github.com/naked-singularity/tinyscope
