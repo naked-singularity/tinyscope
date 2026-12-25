@@ -16,7 +16,7 @@
 - [Открытые вопросы](docs/open-questions.md)
 - [Проверка и эксперименты](docs/verification.md)
 - [Источники компонентов](docs/inventory.md)
-- [Предварительный порядок работы](docs/collaboration-draft.md)
+- [Утверждённые правила работы агентов](AGENTS.md)
 
 ## Принципы
 
